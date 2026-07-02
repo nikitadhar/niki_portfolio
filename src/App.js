@@ -1,23 +1,21 @@
-import logo from './logo.svg';
-import './App.css';
+import AppTheme from "./component/shared-theme/AppTheme";
+import MainRoutes from "./routes/MainRoutes";
+import { BrowserRouter } from "react-router-dom";
+import { useTheme } from "@mui/material/styles";
 
-function App() {
+
+
+function App(props) {
+  const theme = useTheme();
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    // <div className="flex flex-col h-screen bg-[#192e39] bg-gradient-to-r from-green-400 to-blue-500 hover:from-pink-500 hover:to-yellow-500">
+   <div className="flex flex-col min-h-screen bg-background-light
+    dark:bg-background-dark
+    text-text-light
+    dark:text-text-dark"> 
+    <BrowserRouter>
+        <MainRoutes />
+      </BrowserRouter>
     </div>
   );
 }
