@@ -1,5 +1,5 @@
 import React from 'react'
-import ReactRoundedImage from "react-rounded-image"
+// import ReactRoundedImage from "react-rounded-image"
 import nikipic from '../assests/nikipic.jpeg'
 import { Typography } from '@mui/material'
 
@@ -15,14 +15,19 @@ export default function IntroScreen() {
     <Typography>"Full Stack Developer by profession | Passionate coder & problem solver 💻 | from front-end finesse to back-end brilliance! #CodeQueen #TechEnthusiast"</Typography>
       </div>
       <div className='flex-1'>
-      <ReactRoundedImage
+      {/* <ReactRoundedImage
           image={nikipic}
           roundedColor="#321124"
           imageWidth="300"
           imageHeight="300"
           roundedSize="1"
           // borderRadius="70"
-        />
+        /> */}
+        <img
+    src={nikipic}
+    alt="Profile"
+    className="w-64 h-64 rounded-full object-cover"
+/>
       </div>
     </div>
     </div>
