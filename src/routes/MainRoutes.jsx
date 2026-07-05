@@ -10,6 +10,7 @@ import Projects from '../component/Projects';
 import Contacts from '../component/Contacts';
 import Skills from '../component/Skills';
 import Education from '../component/Education';
+import Contact from '../component/Contacts';
 
 export default function MainRoutes() {
   return (
@@ -20,6 +21,7 @@ export default function MainRoutes() {
     <Skills/>
     <Projects/>
     <Education/>
+    <Contact/>
     </div>
       // <Routes>
       //   <Route path="/" element={<Portfolio />}>

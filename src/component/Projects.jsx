@@ -59,7 +59,7 @@ export default function Projects() {
         "Tailwind CSS",
       ],
       github: "#",
-      live: "#",
+      live: "https://notessharingap.netlify.app/",
     },
   ];
 

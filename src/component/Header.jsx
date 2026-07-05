@@ -32,6 +32,7 @@ export default function Header() {
     <a href="#experiance">Experience</a>
     <a href="#projects">Projects</a>
     <a href="#education">Education</a>
+    <a href="#contacts">Contacts</a>
   </nav>
 
   {/* Desktop Social Icons */}
@@ -96,6 +97,9 @@ export default function Header() {
 
       <MenuItem onClick={handleClose}>
         <a href="#education">Education</a>
+      </MenuItem>
+       <MenuItem onClick={handleClose}>
+        <a href="#contacts">Contacts</a>
       </MenuItem>
 
       <MenuItem>

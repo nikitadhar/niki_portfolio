@@ -29,7 +29,7 @@ export default function About() {
       <div className='flex-1  justify-center md:flex hidden'>
         <Avatar
           alt="Remy Sharp"
-          src="/static/images/avatar/1.jpg"
+          src="niki_pic.jpg"
           sx={{ width: 150, height: 150 }}
         />
       </div>
